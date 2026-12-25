@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI/ML Academy</title>
+<meta name="description" content="Platform belajar AI dan machine learning berbahasa Indonesia: tes diagnostik berkalibrasi, lesson dengan matematika penuh, dan laboratorium yang benar-benar mengeksekusi kode di browser.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.19.1/dist/katex.min.css">
+<link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+
+<a class="skip" href="#main">Lewati ke konten</a>
+
+<header class="topbar">
+  <div class="brand">
+    <span class="mark" aria-hidden="true"></span>
+    <span class="brand-name">AI/ML Academy</span>
+    <span class="chip chip-slice" id="brandChip">Core · Phase 1–9</span>
+  </div>
+  <div class="topbar-right">
+    <div class="metric" title="Experience point diberikan atas mastery, bukan waktu belajar">
+      <span class="metric-label">XP</span><span class="metric-value" id="xpValue">0</span>
+    </div>
+    <div class="metric" title="Jumlah hari belajar berturut-turut">
+      <span class="metric-label">Streak</span><span class="metric-value" id="streakValue">0</span>
+    </div>
+    <button class="btn-icon" id="themeToggle" aria-label="Ganti mode gelap atau terang" title="Ganti tema (T)">◐</button>
+  </div>
+</header>
+
+<div class="shell">
+  <nav class="rail" aria-label="Navigasi utama">
+    <a href="#dashboard" data-nav="dashboard"><span class="rail-i">▦</span>Dashboard</a>
+    <a href="#curriculum" data-nav="curriculum"><span class="rail-i">▤</span>Kurikulum</a>
+    <a href="#diagnostic" data-nav="diagnostic"><span class="rail-i">◎</span>Tes Diagnostik</a>
+    <a href="#labs" data-nav="labs"><span class="rail-i">◢</span>Laboratorium</a>
+    <a href="#projects" data-nav="projects"><span class="rail-i">◆</span>Mini Project</a>
+    <a href="#progress" data-nav="progress"><span class="rail-i">◷</span>Progress</a>
+    <a href="#about" data-nav="about"><span class="rail-i">◇</span>Tentang</a>
+    <div class="rail-foot">
+      <div class="kbd-hint"><kbd>1</kbd>–<kbd>7</kbd> pindah halaman · <kbd>T</kbd> tema</div>
+    </div>
+  </nav>
+
+  <main id="main" tabindex="-1">
+    <div id="view" aria-live="polite"></div>
+  </main>
+</div>
+
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/katex@0.19.1/dist/katex.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/katex@0.19.1/dist/contrib/auto-render.min.js" defer></script>
+<script type="module" src="assets/js/main.js"></script>
+<noscript>
+  <p style="padding:24px">Platform ini menjalankan Python, menghitung gradien, dan merender matematika di
+  browser Anda. Semuanya butuh JavaScript aktif.</p>
+</noscript>
+</body>
+</html>
